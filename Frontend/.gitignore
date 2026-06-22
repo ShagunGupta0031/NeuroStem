@@ -1,0 +1,6 @@
+vercel --prodnode_modules
+.env
+*.log
+dist
+build
+.vercel
