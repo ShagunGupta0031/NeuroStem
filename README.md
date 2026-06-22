@@ -505,41 +505,32 @@ Response: {
 ## 📁 Project Structure
 
 ```
-webapp
-├─ BACKEND
-│  ├─ BACKEND
-│  │  ├─ .env
-│  │  ├─ data
-│  │  │  └─ neurostem.db
-│  │  ├─ db.js
-│  │  ├─ error.log
-│  │  ├─ eslint.config.js
-│  │  ├─ package-lock.json
-│  │  ├─ package.json
-│  │  ├─ README.md
-│  │  ├─ server-groq.js
-│  │  ├─ server.js
-│  │  ├─ test-groq.js
-│  │  ├─ uploads
-│  │  │  ├─ card-1779982341500-oi5g1z.jpg
-│  │  │  └─ card-1779982808618-9076bf.jpg
-│  │  └─ vite.config.js
-│  └─ package-lock.json
-└─ Frontend
-   ├─ config.js
-   ├─ index.html
-   ├─ package-lock.json
-   ├─ package.json
-   ├─ README.md
-   ├─ script-fixed.js
-   ├─ script-new.js
-   ├─ script-replace.js
-   ├─ script.js
-   ├─ serve.js
-   ├─ server.js
-   └─ style.css
+## 📁 Project Structure
 
-```
+NEUROSTEM
+│
+├── BACKEND/
+│   ├── data/
+│   ├── uploads/
+│   ├── server.js
+│   ├── db.js
+│   ├── package.json
+│   └── vite.config.js
+│
+├── Frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── assets/
+│   │   └── App.jsx
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+├── .github/
+├── README.md
+└── package-lock.json
 
 ### Database Schema
 
